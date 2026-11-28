@@ -190,6 +190,7 @@ header {
         margin: 0 auto;
         height: 38px;
         width: 38px;
+        transform: translateY(8px);
     }
 
     .navbar {
@@ -197,12 +198,40 @@ header {
         padding: 12px;
     }
 
+    .nav-links {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 4px;
+        width: 100%;
+    }
+
     .nav-links a {
         font-size: 14px;
+        font-weight: 500;
+        gap: 4px;
+        white-space: nowrap;
     }
 
     .footer-container {
         justify-content: flex-start;
+    }
+}
+
+@media (max-width: 340px) {
+    .nav-links {
+        gap: 2px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-links .material-symbols-outlined {
+        font-size: 14px;
+    }
+
+    .nav-links li:last-child .material-symbols-outlined {
+        font-size: 16px;
     }
 }
 
@@ -213,5 +242,16 @@ header {
 
     .nav-links {
         justify-content: flex-end;
+    }
+}
+
+@media (orientation: landscape) and (max-width: 992px) {
+    .nav-links {
+        flex-wrap: nowrap;
+    }
+
+    .nav-links a {
+        font-weight: 700;
+        white-space: nowrap;
     }
 }
