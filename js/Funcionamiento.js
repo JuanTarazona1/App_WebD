@@ -1,8 +1,33 @@
-const SERVICE_ID = "service_j74hh5b";
+const SERVICE_ID = "service_j3cqw4g";
 const TEMPLATE_ID = "template_ozmoyg7";
 const PUBLIC_KEY = "vWJG86ADBL4h0kUGQ";
 
 const form = document.getElementById("contact-form");
+
+document.querySelectorAll("[data-open-privacy]").forEach(function(openButton) {
+    const dialog = document.getElementById(openButton.getAttribute("aria-controls"));
+    if (!dialog) {
+        return;
+    }
+
+    openButton.addEventListener("click", function() {
+        dialog.showModal();
+    });
+
+    dialog.querySelectorAll("[data-close-privacy]").forEach(function(closeButton) {
+        closeButton.addEventListener("click", function() {
+            dialog.close();
+            openButton.focus();
+        });
+    });
+
+    dialog.addEventListener("click", function(event) {
+        if (event.target === dialog) {
+            dialog.close();
+            openButton.focus();
+        }
+    });
+});
 
 if (form) {
     const statusMessage = form.querySelector(".final-message");
@@ -62,17 +87,4 @@ if (form) {
             counter.textContent = `${this.value.length}/${textarea.maxLength} caracteres`;
         });
     }
-}
-
-function initMap() {
-    const ubicacion = { lat: 4.60971, lng: -74.08365 };
-    const map = new google.maps.Map(document.getElementById("map"), {
-    zoom: 15,
-    center: ubicacion,
-    });
-    new google.maps.Marker({
-    position: ubicacion,
-    map: map,
-    title: "Avisos Publicitarios"
-    });
 }

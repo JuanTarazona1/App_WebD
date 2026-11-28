@@ -1,77 +1,3 @@
-html {
-    scroll-behavior: smooth;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: sans-serif;
-    font-optical-sizing: auto;
-}
-
-body {
-    background-color: #fafafa;
-}
-
-header {
-    box-shadow: 1px 1px 3px rgb(152, 150, 150);
-    border-bottom: 2px solid #e22222;
-}
-
-.head img {
-    position: absolute;
-    margin: 4px 11px 0 13px;
-    height: 40px;
-    width: 40px;
-}
-
-.nav-links .material-symbols-outlined {
-    font-size: 16px;
-}
-
-.nav-links li:last-child .material-symbols-outlined {
-    font-size: 20px;
-}
-
-.navbar {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 15px 3vw;
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-.nav-links a {
-    text-decoration: none;
-    font-weight: 100;
-    color: #111;
-    font-size: 16px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    transition: color 0.2s ease;
-    transition: transform 0.2s ease;
-    touch-action: manipulation;
-    will-change: transform;
-}
-
-.nav-links a:hover {
-    color: #e22222;
-    transform: scale(1.20);
-}
-
 .hero-nosotros {
     text-align: center;
     margin: auto;
@@ -448,359 +374,231 @@ header {
     }
 }
 
-.footer {
-    background-color: #000;
-    color: #fff;
-    padding: 40px 20px;
-    font-family: Arial, sans-serif;
-}
-
-.footer-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    gap: 20px;
-}
-
-.footer-section {
-    max-width: 320px;
-}
-
-.footer-section .footer-p {
-    line-height: 20px;
-}
-
-.h2-logo {
-    color: #e22222;
-    margin-top: 30px;
-}
-
-.footer-section h3 {
-    color: rgb(216, 216, 0);
-    margin-top: 30px;
-    margin-bottom: 20px;
-    font-size: 17px;
-}
-
-.footer-section ul {
-    list-style: none;
-    padding: 0;
-}
-
-.footer-section p, li {
-    color: #c4c4c4;
-    line-height: 20px;
-}
-
-.footer-section .material-symbols-outlined {
-    font-size: 20px;
-    color: #e22222;
-}
-
-.footer-section ul li {
-    margin-bottom: 6px;
-}
-
-.social-icons {
-    margin-top: 20px;
-    display: flex;
-    flex-direction: row;
-}
-
-.social-icons a {
-    color: white;
-    margin: 10px;
-    font-size: 18px;
-}
-
-.quote-btn {
-    background-color: red;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    margin-top: 10px;
-    cursor: pointer;
-}
-
-.quote-btn:hover {
-    background-color: darkred;
-}
-
-.footer p {
-    margin: 6px 0;
-}
-
-.footer i {
-    margin-right: 8px;
-}
-
-.copyright {
-    border-top: 0.01px solid rgb(70, 70, 70);
-    width: 1170px;
-    margin-top: 30px;
-}
-
-.copyright-p {
-    padding-top: 20px;
-    color: #b1b1b1;
-    text-align: center;
-    font-size: 13px;
-}
-
 /* =========================================
-   FIXES GLOBALES (siempre)
+    FIXES GLOBALES (siempre)
 ========================================= */
 img {
-  max-width: 100%;
-  height: auto;
-  display: block;
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
 /* Títulos/hero con ancho fluido */
 .hero-nosotros {
-  width: min(580px, 92%);
+    width: min(580px, 92%);
 }
 
 /* Evitar scroll horizontal por anchos fijos */
 .copyright {
-  width: min(1170px, 92%);
-  margin-inline: auto;
+    width: min(1170px, 92%);
+    margin-inline: auto;
 }
 
 /* Contenedor historia: que no desborde */
 .container-historia {
-  width: min(1200px, 92%);
-  margin-inline: auto;
+    width: min(1200px, 92%);
+    margin-inline: auto;
 }
 
 /* Imagen historia: estaba con margin-right y top fijo, mejor fluido */
 .image-section {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  min-height: 420px; /* base desktop */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    min-height: 420px; /* base desktop */
 }
 
 .img-historia {
-  margin: 0;               /* antes margin-top/right */
-  border-radius: 12px;
-  width: 100%;
-  max-width: 520px;        /* controla el tamaño */
-  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.25);
+    margin: 0;               /* antes margin-top/right */
+    border-radius: 12px;
+    width: 100%;
+    max-width: 520px;        /* controla el tamaño */
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.25);
 }
 
 /* Badge + icon + texto: que se posicionen sin romper */
 .badge {
-  right: 18px;
-  bottom: 18px;
+    right: 18px;
+    bottom: 18px;
 }
 
 .image-section .material-symbols-outlined {
-  right: 120px;
-  bottom: 66px;
+    right: 120px;
+    bottom: 66px;
 }
 
 .span-experiencia {
-  right: 28px;
-  bottom: 48px;
+    right: 28px;
+    bottom: 48px;
 }
 
 /* Métricas: quitar margin-inline 80px (rompe en móvil) */
 .metric-container {
-  width: min(1200px, 92%);
-  margin-inline: auto;
-  border-radius: 12px;
+    width: min(1200px, 92%);
+    margin-inline: auto;
+    border-radius: 12px;
 }
 
 /* Región: ancho fluido */
 .region-container {
-  width: min(1200px, 92%);
-  margin-inline: auto;
-  border-radius: 12px;
-  overflow: hidden;
+    width: min(1200px, 92%);
+    margin-inline: auto;
+    border-radius: 12px;
+    overflow: hidden;
 }
 
 .section-image {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
 }
 
 .img-region {
-  width: 100%;
-  max-width: 560px;
-  border-radius: 12px;
+    width: 100%;
+    max-width: 560px;
+    border-radius: 12px;
 }
 
 /* Valores: padding adaptable */
 .valores {
-  padding: 60px 4%;
+    padding: 60px 4%;
 }
 
 /* =========================================
-   TABLET (<= 992px)
+    TABLET (<= 992px)
 ========================================= */
 @media (max-width: 992px) {
-  .navbar {
-    justify-content: center;
-  }
+    .hero-nosotros h1 {
+        font-size: 40px;
+    }
 
-  .nav-links {
-    gap: 18px;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
+    .text-section {
+        padding: 28px;
+    }
 
-  .hero-nosotros h1 {
-    font-size: 40px;
-  }
+    .text-section h2 {
+        font-size: 32px;
+    }
 
-  .text-section {
-    padding: 28px;
-  }
+    /* Métricas: wrap correcto */
+    .metric-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+        padding: 16px;
+    }
 
-  .text-section h2 {
-    font-size: 32px;
-  }
+    .metric-box {
+        width: min(240px, 100%);
+    }
 
-  /* Métricas: wrap correcto */
-  .metric-container {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 14px;
-    padding: 16px;
-  }
-
-  .metric-box {
-    width: min(240px, 100%);
-  }
-
-  /* Region: apila mejor */
-  .section-text {
-    padding: 26px;
-  }
+    /* Region: apila mejor */
+    .section-text {
+        padding: 26px;
+    }
 }
 
 /* =========================================
-   MOBILE (<= 768px)
+    MOBILE (<= 768px)
 ========================================= */
 @media (max-width: 768px) {
-  .head img {
-    position: static;
-    margin: auto;
-    height: 38px;
-    width: 38px;
-  }
+    .hero-nosotros {
+        margin-top: 50px;
+        margin-bottom: 90px;
+    }
 
-  .navbar {
-    padding: 12px;
-  }
+    .hero-nosotros h1 {
+        font-size: 34px;
+    }
 
-  .nav-links a {
-    font-size: 14px;
-  }
+    .hero-nosotros p {
+        font-size: 16px;
+        white-space: normal;
+        padding-bottom: 30px;
+    }
 
-  .hero-nosotros {
-    margin-top: 50px;
-    margin-bottom: 90px;
-  }
+    /* Historia: apilar y que la imagen no tenga "min-height gigante" */
+    .container-historia {
+        flex-direction: column;
+        margin-bottom: 90px;
+    }
 
-  .hero-nosotros h1 {
-    font-size: 34px;
-  }
+    .image-section {
+        min-height: auto;
+        padding-top: 0;
+    }
 
-  .hero-nosotros p {
-    font-size: 16px;
-    white-space: normal;
-    padding-bottom: 30px;
-  }
+    /* Métricas: grilla 2 columnas (mejor que flex en móvil) */
+    .metric-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        padding: 14px;
+    }
 
-  /* Historia: apilar y que la imagen no tenga "min-height gigante" */
-  .container-historia {
-    flex-direction: column;
-    margin-bottom: 90px;
-  }
+    .metric-box {
+        width: 100%;
+        padding: 16px;
+    }
 
-  .image-section {
-    min-height: auto;
-    padding-top: 0;
-  }
+    /* Región: columna */
+    .region-container {
+        flex-direction: column;
+        margin-top: 70px;
+    }
 
-  /* Métricas: grilla 2 columnas (mejor que flex en móvil) */
-  .metric-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-    padding: 14px;
-  }
+    .section-image {
+        min-height: auto;
+        padding: 14px;
+    }
 
-  .metric-box {
-    width: 100%;
-    padding: 16px;
-  }
+    .section-text {
+        padding: 18px;
+    }
 
-  /* Región: columna */
-  .region-container {
-    flex-direction: column;
-    margin-top: 70px;
-  }
+    .section-text h3 {
+        font-size: 24px;
+    }
 
-  .section-image {
-    min-height: auto;
-    padding: 14px;
-  }
+    /* Valores */
+    .valores h2 {
+        font-size: 28px;
+    }
 
-  .section-text {
-    padding: 18px;
-  }
-
-  .section-text h3 {
-    font-size: 24px;
-  }
-
-  /* Valores */
-  .valores h2 {
-    font-size: 28px;
-  }
-
-  /* Footer */
-  .footer-container {
-    justify-content: flex-start;
-  }
 }
 
 /* =========================================
-   MOBILE CHICO (<= 480px)
+    MOBILE CHICO (<= 480px)
 ========================================= */
 @media (max-width: 480px) {
-  .hero-nosotros h1 {
-    font-size: 30px;
-  }
+    .hero-nosotros h1 {
+        font-size: 30px;
+    }
 
-  /* Métricas: una columna */
-  .metric-container {
-    grid-template-columns: 1fr;
-  }
+    /* Métricas: una columna */
+    .metric-container {
+        grid-template-columns: 1fr;
+    }
 
-  .text-section h2 {
-    font-size: 28px;
-  }
+    .text-section h2 {
+        font-size: 28px;
+    }
 
-  .text-section p {
-    font-size: 15px;
-  }
+    .text-section p {
+        font-size: 15px;
+    }
 
-  .cta {
-    padding: 60px 16px;
-  }
+    .cta {
+        padding: 60px 16px;
+    }
 
-  .cta h2 {
-    font-size: 24px;
-  }
+    .cta h2 {
+        font-size: 24px;
+    }
 
-  .cta p {
-    font-size: 16px;
-  }
+    .cta p {
+        font-size: 16px;
+    }
 }

@@ -1,0 +1,248 @@
+.privacy-consent {
+    grid-column: 1 / -1;
+    display: grid;
+    gap: 8px;
+    padding: 14px 16px;
+    border: 1px solid #e7e7e7;
+    border-radius: 10px;
+    background: #fff;
+    text-align: left;
+}
+
+.privacy-consent label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #333;
+    font-size: 14px;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.privacy-consent input {
+    flex: 0 0 auto;
+    width: 18px;
+    height: 18px;
+    margin-top: 1px;
+    accent-color: #d32f2f;
+}
+
+.privacy-open {
+    justify-self: start;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #b82020;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: left;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.privacy-open:hover,
+.privacy-open:focus-visible {
+    color: #841616;
+}
+
+.privacy-dialog {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    width: min(760px, calc(100% - 32px));
+    max-width: none;
+    height: min(88dvh, 820px);
+    max-height: min(88dvh, 820px);
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    border-radius: 18px;
+    color: #252525;
+    background: #fff;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, .28);
+}
+
+.privacy-dialog:not([open]) {
+    display: none;
+}
+
+.privacy-dialog[open] {
+    display: flex;
+}
+
+.privacy-dialog::backdrop {
+    background: rgba(15, 18, 24, .68);
+    backdrop-filter: blur(3px);
+}
+
+.privacy-dialog-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 25px 30px 20px;
+    border-bottom: 1px solid #ececec;
+    background: #fff;
+    text-align: center;
+}
+
+.privacy-dialog-header > div {
+    width: 100%;
+    padding: 0 48px;
+}
+
+.privacy-eyebrow {
+    display: block;
+    margin-bottom: 8px;
+    color: #bd2424;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+}
+
+.privacy-dialog-header h2 {
+    max-width: 580px;
+    margin: 0 auto;
+    color: #171717;
+    font-size: clamp(22px, 3vw, 29px);
+    line-height: 1.2;
+    text-align: center;
+}
+
+.privacy-close {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    flex: 0 0 auto;
+    display: grid;
+    width: 38px;
+    height: 38px;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #f3f3f3;
+    color: #333;
+    font-size: 27px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.privacy-dialog-content {
+    flex: 1;
+    min-height: 0;
+    padding: 22px 30px 28px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    color: #4a4a4a;
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+.privacy-dialog-content .privacy-intro {
+    margin-bottom: 22px;
+    padding: 15px 17px;
+    border-left: 4px solid #d32f2f;
+    border-radius: 0 8px 8px 0;
+    background: #fff6f5;
+    color: #343434;
+}
+
+.privacy-dialog-content section {
+    margin: 0 0 20px;
+}
+
+.privacy-dialog-content h3 {
+    margin-bottom: 7px;
+    color: #222;
+    font-size: 17px;
+    line-height: 1.35;
+}
+
+.privacy-dialog-content p + p {
+    margin-top: 9px;
+}
+
+.privacy-dialog-content a {
+    color: #a51f1f;
+    overflow-wrap: anywhere;
+}
+
+.privacy-dialog-content .privacy-updated {
+    margin-top: 24px;
+    color: #777;
+    font-size: 13px;
+}
+
+.privacy-dialog-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding: 14px 30px;
+    border-top: 1px solid #ececec;
+    background: #fff;
+}
+
+.privacy-accept {
+    min-width: 120px;
+    padding: 11px 20px;
+    border: 0;
+    border-radius: 7px;
+    background: #d32f2f;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.privacy-accept:hover,
+.privacy-accept:focus-visible {
+    background: #b82020;
+}
+
+@media (max-width: 600px) {
+    .privacy-consent {
+        padding: 12px;
+    }
+
+    .privacy-dialog {
+        width: calc(100% - 20px);
+        height: 92dvh;
+        max-height: 92dvh;
+        border-radius: 14px;
+    }
+
+    .privacy-dialog-header {
+        gap: 12px;
+        padding: 19px 18px 16px;
+    }
+
+    .privacy-dialog-header > div {
+        padding: 0 42px;
+    }
+
+    .privacy-close {
+        top: 19px;
+        right: 18px;
+    }
+
+    .privacy-dialog-content {
+        padding: 17px 18px 22px;
+        font-size: 14px;
+    }
+
+    .privacy-dialog-content h3 {
+        font-size: 16px;
+    }
+
+    .privacy-dialog-footer {
+        padding: 12px 18px;
+    }
+
+    .privacy-accept {
+        width: 100%;
+    }
+}
