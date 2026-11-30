@@ -865,6 +865,11 @@ button {
         max-width: 100%;
     }
 
+    .div-container {
+        width: 92%;
+        margin-inline: auto;
+    }
+
     /* El contenedor del hero tenía padding-left grande */
     .hero-text {
         padding-left: 0;

@@ -590,6 +590,10 @@ img {
         padding: 16px;
     }
 
+    .metric-box p {
+        font-weight: 300;
+    }
+
     /* Gallery: 1 columna más cómodo */
     .gallery {
         grid-template-columns: 1fr;
@@ -622,6 +626,11 @@ img {
 
     .proceso-texto h2 {
         font-size: 26px;
+    }
+
+    .proceso-texto > span {
+        width: max-content;
+        white-space: nowrap;
     }
 
     /* CTA */

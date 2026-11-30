@@ -504,6 +504,10 @@ img {
     MOBILE (<= 768px)
 ========================================= */
 @media (max-width: 768px) {
+    .copyright {
+        width: 100%;
+    }
+
     .hero-nosotros {
         margin-top: 50px;
         margin-bottom: 90px;
@@ -556,6 +560,11 @@ img {
 
     .section-text {
         padding: 18px;
+    }
+
+    .tag-nosotros {
+        width: max-content;
+        white-space: nowrap;
     }
 
     .section-text h3 {

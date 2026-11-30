@@ -173,7 +173,9 @@
     color: #868686;
 }
 
-.metric-box button {
+.metric-box button,
+.metric-box .maps-link {
+    display: inline-block;
     background-color: #e22222;
     color: white;
     padding: 10px 10px;
@@ -183,12 +185,14 @@
     border-radius: 8px;
     text-decoration: none;
     font-size: 13px;
+    text-align: center;
     transition: transform 0.2s ease;
     touch-action: manipulation;
     will-change: transform;
 }
 
-.metric-box button:hover {
+.metric-box button:hover,
+.metric-box .maps-link:hover {
     transform: scale(1.08);
 }
 
@@ -594,6 +598,14 @@ MOBILE (<= 768px)
 =========================== */
 @media (max-width: 768px){
 
+    .copyright{
+        width: 100%;
+    }
+
+    .metric-box p{
+        font-weight: 300;
+    }
+
     .hero-contacto{
         margin-top: 50px;
         margin-bottom: 90px;
@@ -647,7 +659,8 @@ MOBILE (<= 768px)
 
     .container-cuentanos h2{ font-size: 26px; }
 
-    .metric-box button{
+    .metric-box button,
+    .metric-box .maps-link {
         width: 100%;
     }
 }
